@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Santo Domingo de Guzmán - Imprimible</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 1.5cm;
+        }
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            color: #1c1e21;
+            background: white;
+            padding: 0;
+            margin: 0;
+            line-height: 1.4;
+            font-size: 10pt;
+        }
+        .container {
+            max-width: 100%;
+            padding: 0;
+        }
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .col-lg-4, .col-lg-8 {
+            flex: 0 0 50%;
+            padding: 0 8px;
+        }
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            page-break-inside: avoid;
+        }
+        .card-header {
+            background-color: #f0f2f5;
+            padding: 8px 12px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-bottom: 1px solid #ddd;
+        }
+        .card-body {
+            padding: 10px 12px;
+            font-size: 10pt;
+        }
+        .intro-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .intro-list li {
+            margin-bottom: 6px;
+            display: flex;
+            align-items: flex-start;
+        }
+        .intro-list li i {
+            margin-right: 8px;
+            color: #1877f2;
+            min-width: 16px;
+            text-align: center;
+        }
+        .friend-img {
+            width: 100%;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 4px;
+        }
+        .post-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .post-header h6 {
+            margin: 0;
+            font-size: 10pt;
+            font-weight: bold;
+        }
+        .post-header small {
+            font-size: 8pt;
+            color: #606770;
+        }
+        .custom-height {
+            width: 100%;
+            height: 100px;
+            object-fit: cover;
+            margin: 8px 0;
+            border-radius: 6px;
+        }
+        .img-placeholder {
+            background-color: #eee;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 8pt;
+            color: #666;
+            border-radius: 6px;
+        }
+        .comment {
+            margin-left: 20px;
+            font-size: 9pt;
+            border-left: 2px solid #ddd;
+            padding-left: 8px;
+            margin-top: 4px;
+        }
+        .comment h6 {
+            margin: 0;
+            font-size: 9pt;
+            font-weight: bold;
+        }
+        .comment p {
+            margin: 2px 0;
+            font-size: 9pt;
+        }
+        .comment small {
+            font-size: 7pt;
+            color: #666;
+        }
+
+        /* Ocultar elementos no necesarios en impresión */
+        .profile-tabs, .btn-facebook, .icon-circle, .nav, .d-flex > input, hr, .post-actions {
+            display: none !important;
+        }
+        .cover-photo, .profile-picture, .profile-name {
+            position: static !important;
+            transform: none !important;
+        }
+        .cover-photo img, .profile-picture img {
+            width: 100% !important;
+            height: auto !important;
+            border-radius: 8px;
+        }
+        .profile-name {
+            color: #000 !important;
+            text-shadow: none !important;
+            font-size: 18pt !important;
+            margin: 10px 0;
+        }
+        .main-content {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Encabezado con foto y nombre -->
+        <div class="cover-photo">
+            <img src="basilica.jpg" alt="Basílica de Santo Domingo" style="width: 100%;">
+        </div>
+        <div class="profile-picture">
+            <img src="perfil.jpg" alt="Santo Domingo de Guzmán">
+        </div>
+        <div class="profile-name">Santo Domingo de Guzmán</div>
+
+        <div class="row main-content">
+            <!-- Columna izquierda -->
+            <div class="col-lg-4">
+                <!-- Información -->
+                <div class="card">
+                    <div class="card-header">Información</div>
+                    <div class="card-body">
+                        <ul class="intro-list">
+                            <li><i class="bi bi-book"></i> Fundador de la Orden de Predicadores (Dominicos)</li>
+                            <li><i class="bi bi-geo-alt-fill"></i> Caleruega, España (1170) – Bolonia, Italia (1221)</li>
+                            <li><i class="bi bi-mortarboard"></i> Estudió Teología en Palencia</li>
+                            <li><i class="bi bi-calendar-event"></i> Festividad: 8 de agosto</li>
+                            <li><i class="bi bi-star"></i> Patrón de los Astrónomos</li>
+                            <li><i class="bi bi-quote"></i> Lema: "Hablar sólo con Dios o de Dios"</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Fotos -->
+                <div class="card">
+                    <div class="card-header">Fotos</div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-4 mb-2"><img src="rosario.jpg" class="friend-img" alt="Rosario"></div>
+                            <div class="col-4 mb-2"><img src="iglesia.jpg" class="friend-img" alt="Iglesia"></div>
+                            <div class="col-4 mb-2"><img src="perro.jpg" class="friend-img" alt="Perro con antorcha"></div>
+                            <div class="col-4 mb-2"><img src="interior.jpg" class="friend-img" alt="Interior"></div>
+                            <div class="col-4 mb-2"><img src="monjes.jpg" class="friend-img" alt="Monjes"></div>
+                            <div class="col-4 mb-2"><img src="rezar.jpg" class="friend-img" alt="Rezar"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Amigos -->
+                <div class="card">
+                    <div class="card-header">Amigos</div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-4 mb-2">
+                                <img src="francisco.jpg" class="friend-img" alt="San Francisco">
+                                <small class="d-block text-center">San Francisco</small>
+                            </div>
+                            <div class="col-4 mb-2">
+                                <img src="rosa.jpg" class="friend-img" alt="Santa Rosa">
+                                <small class="d-block text-center">Santa Rosa</small>
+                            </div>
+                            <div class="col-4 mb-2">
+                                <img src="honorio.jpg" class="friend-img" alt="Papa Honorio III">
+                                <small class="d-block text-center">Papa Honorio III</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna central -->
+            <div class="col-lg-8">
+                <!-- Publicación 1 -->
+                <div class="card">
+                    <div class="card-body">
+                        <div class="post-header">
+                            <div>
+                                <h6>Santo Domingo de Guzmán</h6>
+                                <small>6 de agosto de 1221</small>
+                            </div>
+                        </div>
+                        <p>«La caridad es el alma de la virtud, la que da vida a todas las demás. Sin ella, las demás virtudes no pueden vivir.»</p>
+                        <img src="caridad.jpg" class="custom-height" alt="Caridad">
+                    </div>
+                </div>
+
+                <!-- Publicación 2 -->
+                <div class="card">
+                    <div class="card-body">
+                        <div class="post-header">
+                            <div>
+                                <h6>Orden de Predicadores</h6>
+                                <small>22 de diciembre de 1216</small>
+                            </div>
+                        </div>
+                        <p>Hoy celebramos la aprobación de nuestra Orden por el Papa Honorio III. ¡Bendito sea Dios! #Dominicos #OrdenDePredicadores</p>
+                        <img src="bula.jpg" class="custom-height" alt="Bula de aprobación">
+                    </div>
+                </div>
+
+                <!-- Publicación 3 -->
+                <div class="card">
+                    <div class="card-body">
+                        <div class="post-header">
+                            <div>
+                                <h6>Santo Domingo de Guzmán</h6>
+                                <small>15 de agosto de 1217</small>
+                            </div>
+                        </div>
+                        <p>Hoy he enviado a los primeros hermanos a París y a Bolonia para establecer centros de estudio. La predicación debe estar fundamentada en el conocimiento sólido de la teología.</p>
+                        <img src="predicadores.jpg" class="custom-height" alt="Predicadores">
+                        <div class="comment">
+                            <h6>Fray Antonio de Montesino</h6>
+                            <p>¡Una decisión inspirada, padre! El estudio es fundamental para nuestra misión.</p>
+                            <small>15 ago 1217</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
